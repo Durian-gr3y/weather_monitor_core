@@ -102,6 +102,21 @@ LOCATIONS = [
 "Sagbama, Bayelsa, Nigeria",
 "Eket, Akwa Ibom, Nigeria",
 "Abak, Akwa Ibom, Nigeria"
+"Ilesa, Osun, Nigeria",
+ "Ikorodu, Lagos, Nigeria",
+ "Ota, Ogun, Nigeria",
+ "Ikere-Ekiti, Ekiti, Nigeria",
+ "Sapele, Delta, Nigeria",
+ "Eket, Akwa Ibom, Nigeria",
+ "Ikom, Cross River, Nigeria",
+ "Orlu, Imo, Nigeria",
+ "Ohafia, Abia, Nigeria",
+ "Onitsha, Anambra, Nigeria",
+ "Bauchi, Bauchi, Nigeria",
+ "Gombe, Gombe, Nigeria",
+ "Gusau, Zamfara, Nigeria",
+ "Zaria, Kaduna, Nigeria",
+ "Bida, Niger, Nigeria"
     ]
 
 # Cache settings
