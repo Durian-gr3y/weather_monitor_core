@@ -17,6 +17,7 @@ from geopy.exc import GeocoderTimedOut, GeocoderUnavailable
 API_KEY = os.environ.get("OPENWEATHER_API_KEY")
 
 LOCATIONS = [
+
   "Aba, Abia, Nigeria",
   "Umuahia, Abia, Nigeria",
   "Mubi, Adamawa, Nigeria",
