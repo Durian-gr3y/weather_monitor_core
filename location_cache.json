@@ -1,153 +1,369 @@
 {
-  "version": "aa59a8c9b00795aa18bf71a3fa41169a4e98231f1b3b07205d9efa1b5a9c6fd8",
+  "version": "f3081e6b2ff4cddbdc6bf5384c676e4708b88d6f40f9b98afbdb1a7ab926cac8",
   "locations": {
-    "Bauchi, Bauchi, Nigeria": {
-      "lat": 10.3168749,
-      "lon": 9.8410189
+    "Aba, Abia, Nigeria": {
+      "lat": 5.1128008,
+      "lon": 7.3651376
     },
-    "Azare, Bauchi, Nigeria": {
-      "lat": 11.6729045,
-      "lon": 10.1918308
-    },
-    "Gombe, Gombe, Nigeria": {
-      "lat": 10.2822161,
-      "lon": 11.1629771
-    },
-    "Kumo, Gombe, Nigeria": {
-      "lat": 10.0490389,
-      "lon": 11.210524
-    },
-    "Gusau, Zamfara, Nigeria": {
-      "lat": 12.1658358,
-      "lon": 6.6606398
+    "Umuahia, Abia, Nigeria": {
+      "lat": 5.5324032,
+      "lon": 7.4924165
     },
     "Mubi, Adamawa, Nigeria": {
       "lat": 10.267607,
       "lon": 13.264359
     },
-    "Jimeta, Adamawa, Nigeria": {
-      "lat": 9.2780486,
-      "lon": 12.4528047
+    "Yola, Adamawa, Nigeria": {
+      "lat": 9.2089255,
+      "lon": 12.4802485
+    },
+    "Eket, Akwa Ibom, Nigeria": {
+      "lat": 4.6360066,
+      "lon": 7.9575416
+    },
+    "Ikot Ekpene, Akwa Ibom, Nigeria": {
+      "lat": 5.181975,
+      "lon": 7.7132177
+    },
+    "Uyo, Akwa Ibom, Nigeria": {
+      "lat": 4.9893785,
+      "lon": 7.997719
+    },
+    "Awka, Anambra, Nigeria": {
+      "lat": 6.218947,
+      "lon": 7.0774372
+    },
+    "Bauchi, Bauchi, Nigeria": {
+      "lat": 10.3168749,
+      "lon": 9.8410189
+    },
+    "Tafawa Balewa, Bauchi, Nigeria": {
+      "lat": 9.8441524,
+      "lon": 9.5933061
+    },
+    "Yenagoa, Bayelsa, Nigeria": {
+      "lat": 4.9334651,
+      "lon": 6.2747786
     },
     "Gboko, Benue, Nigeria": {
       "lat": 7.3778482,
       "lon": 8.8713224
     },
+    "Makurdi, Benue, Nigeria": {
+      "lat": 7.7312634,
+      "lon": 8.538425
+    },
+    "Oju, Benue, Nigeria": {
+      "lat": 6.8701551,
+      "lon": 8.3636442
+    },
     "Otukpo, Benue, Nigeria": {
       "lat": 7.1912599,
       "lon": 8.1328576
     },
-    "Katsina-Ala, Benue, Nigeria": {
-      "lat": 7.313762,
-      "lon": 9.5660977
+    "Zaki-Biam, Benue, Nigeria": {
+      "lat": 7.510068,
+      "lon": 9.6135127
     },
-    "Bida, Niger, Nigeria": {
-      "lat": 9.083333,
-      "lon": 6.016667
+    "Calabar, Cross River, Nigeria": {
+      "lat": 4.9795999,
+      "lon": 8.3373597
     },
-    "Suleja, Niger, Nigeria": {
-      "lat": 9.2081657,
-      "lon": 7.1871897
+    "Ikom, Cross River, Nigeria": {
+      "lat": 5.962765,
+      "lon": 8.7239694
     },
-    "Kontagora, Niger, Nigeria": {
-      "lat": 10.399893,
-      "lon": 5.4694905
+    "Obudu, Cross River, Nigeria": {
+      "lat": 6.5583976,
+      "lon": 9.0532889
     },
-    "Agaie, Niger, Nigeria": {
-      "lat": 8.9354301,
-      "lon": 6.4320188
+    "Abraka, Delta, Nigeria": {
+      "lat": 5.7836006,
+      "lon": 6.1004743
     },
-    "Tambuwal, Sokoto, Nigeria": {
-      "lat": 12.3986484,
-      "lon": 4.9429866
+    "Asaba, Delta, Nigeria": {
+      "lat": 6.1858825,
+      "lon": 6.7297071
     },
-    "Wurno, Sokoto, Nigeria": {
-      "lat": 13.2428503,
-      "lon": 5.4760516
+    "Oghara, Delta, Nigeria": {
+      "lat": 5.5896798,
+      "lon": 6.0997825
     },
-    "Wukari, Taraba, Nigeria": {
-      "lat": 7.8705196,
-      "lon": 9.7775523
+    "Ughelli, Delta, Nigeria": {
+      "lat": 5.494188,
+      "lon": 5.995321
     },
-    "Gembu, Taraba, Nigeria": {
-      "lat": 6.7163539,
-      "lon": 11.253522
+    "Warri, Delta, Nigeria": {
+      "lat": 5.5186186,
+      "lon": 5.7480196
     },
-    "Onitsha, Anambra, Nigeria": {
-      "lat": 6.1461619,
-      "lon": 6.8019088
+    "Abakaliki, Ebonyi, Nigeria": {
+      "lat": 6.3208897,
+      "lon": 8.1133202
     },
-    "Ekwulobia, Anambra, Nigeria": {
-      "lat": 6.02381,
-      "lon": 7.0823847
+    "Afikpo, Ebonyi, Nigeria": {
+      "lat": 5.8837902,
+      "lon": 7.9372068
     },
-    "Ihiala, Anambra, Nigeria": {
-      "lat": 5.8443234,
-      "lon": 6.8732874
+    "Benin City, Edo, Nigeria": {
+      "lat": 6.3330586,
+      "lon": 5.6221058
     },
-    "Ohafia, Abia, Nigeria": {
-      "lat": 5.6629148,
-      "lon": 7.8324886
+    "Igarra, Edo, Nigeria": {
+      "lat": 7.2826833,
+      "lon": 6.0878
     },
-    "Arochukwu, Abia, Nigeria": {
-      "lat": 5.5185153,
-      "lon": 7.8694045
+    "Igueben, Edo, Nigeria": {
+      "lat": 6.6018648,
+      "lon": 6.242448
     },
-    "Zaria, Kaduna, Nigeria": {
-      "lat": 11.0248119,
-      "lon": 7.6518533
+    "Okada, Edo, Nigeria": {
+      "lat": 6.732728,
+      "lon": 5.389892
+    },
+    "Ado Ekiti, Ekiti, Nigeria": {
+      "lat": 7.6232482,
+      "lon": 5.22274
+    },
+    "Enugu, Enugu, Nigeria": {
+      "lat": 6.4496519,
+      "lon": 7.5136856
+    },
+    "Nsukka, Enugu, Nigeria": {
+      "lat": 6.8561,
+      "lon": 7.3927
+    },
+    "Abaji, FCT, Nigeria": {
+      "lat": 8.8678966,
+      "lon": 6.8281816
+    },
+    "Abuja, FCT, Nigeria": {
+      "lat": 9.0643305,
+      "lon": 7.4892974
+    },
+    "Gombe, Gombe, Nigeria": {
+      "lat": 10.2822161,
+      "lon": 11.1629771
+    },
+    "Kaltungo, Gombe, Nigeria": {
+      "lat": 9.8269458,
+      "lon": 11.4361064
+    },
+    "Owerri, Imo, Nigeria": {
+      "lat": 5.489736,
+      "lon": 7.0341973
+    },
+    "Dutse, Jigawa, Nigeria": {
+      "lat": 11.6909859,
+      "lon": 9.3390747
+    },
+    "Hadejia, Jigawa, Nigeria": {
+      "lat": 12.4526098,
+      "lon": 10.0418934
+    },
+    "Kazaure, Jigawa, Nigeria": {
+      "lat": 12.6649357,
+      "lon": 8.4352429
+    },
+    "Kaduna, Kaduna, Nigeria": {
+      "lat": 10.5182899,
+      "lon": 7.4359863
     },
     "Kafanchan, Kaduna, Nigeria": {
       "lat": 9.58519,
       "lon": 8.2926136
     },
+    "Saminaka, Kaduna, Nigeria": {
+      "lat": 10.414033,
+      "lon": 8.682789
+    },
+    "Zaria, Kaduna, Nigeria": {
+      "lat": 11.0248119,
+      "lon": 7.6518533
+    },
+    "Kano, Kano, Nigeria": {
+      "lat": 11.9939978,
+      "lon": 8.5219738
+    },
     "Funtua, Katsina, Nigeria": {
       "lat": 11.5232142,
       "lon": 7.307497
     },
-    "Daura, Katsina, Nigeria": {
-      "lat": 13.035917,
-      "lon": 8.319388
-    },
-    "Dutsin-Ma, Katsina, Nigeria": {
-      "lat": 12.4067522,
-      "lon": 7.527285
+    "Katsina, Katsina, Nigeria": {
+      "lat": 12.9894283,
+      "lon": 7.6006278
     },
     "Argungu, Kebbi, Nigeria": {
       "lat": 12.6967675,
       "lon": 4.4473728
     },
+    "Birnin Kebbi, Kebbi, Nigeria": {
+      "lat": 12.4573462,
+      "lon": 4.2006114
+    },
+    "Kamba, Kebbi, Nigeria": {
+      "lat": 11.854406,
+      "lon": 3.6550269
+    },
     "Yauri, Kebbi, Nigeria": {
       "lat": 10.7769052,
       "lon": 4.734335
     },
-    "Offa, Kwara, Nigeria": {
-      "lat": 8.1560008,
-      "lon": 4.7227435
+    "Zuru, Kebbi, Nigeria": {
+      "lat": 11.436776,
+      "lon": 5.2311774
+    },
+    "Ankpa, Kogi, Nigeria": {
+      "lat": 7.4693182,
+      "lon": 7.6191528
+    },
+    "Egbe, Kogi, Nigeria": {
+      "lat": 8.216771,
+      "lon": 5.508671
+    },
+    "Idah, Kogi, Nigeria": {
+      "lat": 7.1099854,
+      "lon": 6.7340488
+    },
+    "Kabba, Kogi, Nigeria": {
+      "lat": 7.8287285,
+      "lon": 6.0731
+    },
+    "Lokoja, Kogi, Nigeria": {
+      "lat": 7.802355,
+      "lon": 6.7430327
+    },
+    "Ilorin, Kwara, Nigeria": {
+      "lat": 8.4963657,
+      "lon": 4.5480484
     },
     "Jebba, Kwara, Nigeria": {
       "lat": 9.1204875,
       "lon": 4.8237942
     },
-    "Lagos Island, Lagos, Nigeria": {
-      "lat": 6.5146557,
-      "lon": 3.4907375
+    "Lafiagi, Kwara, Nigeria": {
+      "lat": 8.8537499,
+      "lon": 5.4189547
+    },
+    "Ajegunle, Lagos, Nigeria": {
+      "lat": 6.4481563,
+      "lon": 3.3335102
+    },
+    "Badagry, Lagos, Nigeria": {
+      "lat": 6.4393223,
+      "lon": 2.9060324
+    },
+    "Ikeja, Lagos, Nigeria": {
+      "lat": 6.601627,
+      "lon": 3.3515981
     },
     "Ikorodu, Lagos, Nigeria": {
       "lat": 6.6191233,
       "lon": 3.5041271
     },
-    "Lekki, Lagos, Nigeria": {
-      "lat": 6.4711251,
-      "lon": 3.8147504
+    "Ikotun, Lagos, Nigeria": {
+      "lat": 6.5522982,
+      "lon": 3.2682658
     },
-    "Surulere, Lagos, Nigeria": {
-      "lat": 6.4855737,
-      "lon": 3.3539907
+    "Akwanga, Nasarawa, Nigeria": {
+      "lat": 9.0152703,
+      "lon": 8.3406254
     },
-    "Apapa, Lagos, Nigeria": {
-      "lat": 6.445187,
-      "lon": 3.3683732
+    "Karu, Nasarawa, Nigeria": {
+      "lat": 8.995008,
+      "lon": 7.7512256
+    },
+    "Lafia, Nasarawa, Nigeria": {
+      "lat": 8.4960459,
+      "lon": 8.5147636
+    },
+    "Bida, Niger, Nigeria": {
+      "lat": 9.083333,
+      "lon": 6.016667
+    },
+    "Kontagora, Niger, Nigeria": {
+      "lat": 10.399893,
+      "lon": 5.4694905
+    },
+    "Minna, Niger, Nigeria": {
+      "lat": 9.6187093,
+      "lon": 6.5475752
+    },
+    "New Bussa, Niger, Nigeria": {
+      "lat": 9.883151,
+      "lon": 4.509478
+    },
+    "Zungeru, Niger, Nigeria": {
+      "lat": 9.806177,
+      "lon": 6.1514
+    },
+    "Abeokuta, Ogun, Nigeria": {
+      "lat": 7.161,
+      "lon": 3.348
+    },
+    "Ifo, Ogun, Nigeria": {
+      "lat": 6.7563533,
+      "lon": 3.2416864
+    },
+    "Ijebu Ode, Ogun, Nigeria": {
+      "lat": 6.8140077,
+      "lon": 3.9151668
+    },
+    "Ota, Ogun, Nigeria": {
+      "lat": 6.6845264,
+      "lon": 3.2330105
+    },
+    "Sagamu, Ogun, Nigeria": {
+      "lat": 6.8477165,
+      "lon": 3.6440551
+    },
+    "Akungba Akoko, Ondo, Nigeria": {
+      "lat": 7.46993,
+      "lon": 5.73595
+    },
+    "Akure, Ondo, Nigeria": {
+      "lat": 7.2525595,
+      "lon": 5.1932647
+    },
+    "Ondo, Ondo, Nigeria": {
+      "lat": 7.1,
+      "lon": 4.833333
+    },
+    "Ore, Ondo, Nigeria": {
+      "lat": 6.7456475,
+      "lon": 4.8774753
+    },
+    "Ikire, Osun, Nigeria": {
+      "lat": 7.35,
+      "lon": 4.183333
+    },
+    "Ila Orangun, Osun, Nigeria": {
+      "lat": 8.01554,
+      "lon": 4.904945
+    },
+    "Ile-Ife, Osun, Nigeria": {
+      "lat": 7.482824,
+      "lon": 4.5604451
+    },
+    "Osogbo, Osun, Nigeria": {
+      "lat": 7.7583223,
+      "lon": 4.5750447
+    },
+    "Ibadan, Oyo, Nigeria": {
+      "lat": 7.3783681,
+      "lon": 3.8972331
+    },
+    "Igboho, Oyo, Nigeria": {
+      "lat": 8.844257,
+      "lon": 3.757991
+    },
+    "Ogbomosho, Oyo, Nigeria": {
+      "lat": 8.133,
+      "lon": 4.25
+    },
+    "Okeho, Oyo, Nigeria": {
+      "lat": 8.0572629,
+      "lon": 3.3647277
     },
     "Oyo, Oyo, Nigeria": {
       "lat": 7.8410537,
@@ -157,193 +373,245 @@
       "lat": 8.6742435,
       "lon": 3.397191
     },
-    "Eruwa, Oyo, Nigeria": {
-      "lat": 7.533333,
-      "lon": 3.416667
+    "Jos, Plateau, Nigeria": {
+      "lat": 9.9175125,
+      "lon": 8.8979401
     },
-    "Ilesa, Osun, Nigeria": {
-      "lat": 7.6245894,
-      "lon": 4.7414655
+    "Port Harcourt, Rivers, Nigeria": {
+      "lat": 4.7676576,
+      "lon": 7.0188527
     },
-    "Ede, Osun, Nigeria": {
-      "lat": 7.733333,
-      "lon": 4.433333
+    "Sokoto, Sokoto, Nigeria": {
+      "lat": 13.0610588,
+      "lon": 5.2373194
     },
-    "Iwo, Osun, Nigeria": {
-      "lat": 7.633333,
-      "lon": 4.183333
+    "Jalingo, Taraba, Nigeria": {
+      "lat": 8.894985,
+      "lon": 11.360042
     },
-    "Ikirun, Osun, Nigeria": {
-      "lat": 7.916667,
-      "lon": 4.666667
+    "Mutum Biyu, Taraba, Nigeria": {
+      "lat": 8.6409771,
+      "lon": 10.7750558
     },
-    "Ilaro, Ogun, Nigeria": {
-      "lat": 6.886528,
-      "lon": 3.020501
+    "Ohafia, Abia, Nigeria": {
+      "lat": 5.6629148,
+      "lon": 7.8324886
     },
-    "Otta, Ogun, Nigeria": {
-      "lat": 6.7260155,
-      "lon": 3.9996997
+    "Ikot Abasi, Akwa Ibom, Nigeria": {
+      "lat": 4.5850454,
+      "lon": 7.635553
     },
-    "Ijebu-Igbo, Ogun, Nigeria": {
-      "lat": 6.9703057,
-      "lon": 4.0005264
+    "Aguleri, Anambra, Nigeria": {
+      "lat": 6.3322924,
+      "lon": 6.8779601
     },
-    "Okitipupa, Ondo, Nigeria": {
-      "lat": 6.5654448,
-      "lon": 4.7294512
+    "Nnewi, Anambra, Nigeria": {
+      "lat": 6.019531,
+      "lon": 6.917181
     },
-    "Hadejia, Jigawa, Nigeria": {
-      "lat": 12.4526098,
-      "lon": 10.0418934
+    "Uga, Anambra, Nigeria": {
+      "lat": 5.933333,
+      "lon": 7.083333
     },
-    "Gumel, Jigawa, Nigeria": {
-      "lat": 12.6232524,
-      "lon": 9.4044169
+    "Katsina-Ala, Benue, Nigeria": {
+      "lat": 7.313762,
+      "lon": 9.5660977
     },
-    "Kazaure, Jigawa, Nigeria": {
-      "lat": 12.6649357,
-      "lon": 8.4352429
+    "Ugbokolo, Benue, Nigeria": {
+      "lat": 7.147886,
+      "lon": 7.7794105
     },
-    "Okrika, Rivers, Nigeria": {
-      "lat": 4.6920776,
-      "lon": 7.0614745
+    "Akamkpa, Cross River, Nigeria": {
+      "lat": 5.3896461,
+      "lon": 8.5446556
     },
-    "Degema, Rivers, Nigeria": {
-      "lat": 4.5905613,
-      "lon": 6.9389479
+    "Obubra, Cross River, Nigeria": {
+      "lat": 6.015311,
+      "lon": 8.4146667
     },
-    "Eleme, Rivers, Nigeria": {
-      "lat": 4.7506524,
-      "lon": 7.1474252
-    },
-    "Omoku, Rivers, Nigeria": {
-      "lat": 5.345239,
-      "lon": 6.6569515
-    },
-    "Pankshin, Plateau, Nigeria": {
-      "lat": 9.3054781,
-      "lon": 9.3794144
-    },
-    "Shendam, Plateau, Nigeria": {
-      "lat": 8.7365546,
-      "lon": 9.5155524
-    },
-    "Sapele, Delta, Nigeria": {
-      "lat": 5.8948144,
-      "lon": 5.6795885
+    "Ogoja, Cross River, Nigeria": {
+      "lat": 6.527803,
+      "lon": 8.6878448
     },
     "Agbor, Delta, Nigeria": {
       "lat": 6.2578135,
       "lon": 6.182193
     },
-    "Abraka, Delta, Nigeria": {
-      "lat": 5.7836006,
-      "lon": 6.1004743
+    "Ibusa, Delta, Nigeria": {
+      "lat": 6.175882,
+      "lon": 6.623776
     },
-    "Ozoro, Delta, Nigeria": {
-      "lat": 5.542149,
-      "lon": 6.2267479
+    "Kwale, Delta, Nigeria": {
+      "lat": 5.6965837,
+      "lon": 6.4265493
     },
-    "Uromi, Edo, Nigeria": {
-      "lat": 6.7086526,
-      "lon": 6.3296676
+    "Oleh, Delta, Nigeria": {
+      "lat": 5.4591135,
+      "lon": 6.2036494
     },
-    "Orlu, Imo, Nigeria": {
-      "lat": 5.8179105,
-      "lon": 7.0409322
-    },
-    "Oguta, Imo, Nigeria": {
-      "lat": 5.6594644,
-      "lon": 6.7783824
-    },
-    "Nkwerre, Imo, Nigeria": {
-      "lat": 5.7442951,
-      "lon": 7.0994267
+    "Patani, Delta, Nigeria": {
+      "lat": 5.1745322,
+      "lon": 6.0940441
     },
     "Onueke, Ebonyi, Nigeria": {
       "lat": 6.1669823,
       "lon": 8.0278774
     },
-    "Nkalagu, Ebonyi, Nigeria": {
-      "lat": 6.479417,
-      "lon": 7.778901
+    "Afuze, Edo, Nigeria": {
+      "lat": 6.9690892,
+      "lon": 6.043033
     },
-    "Ugep, Cross River, Nigeria": {
-      "lat": 5.8086,
-      "lon": 8.0812
+    "Agenebode, Edo, Nigeria": {
+      "lat": 7.1055848,
+      "lon": 6.6968575
     },
-    "Ikom, Cross River, Nigeria": {
-      "lat": 5.962765,
-      "lon": 8.7239694
+    "Auchi, Edo, Nigeria": {
+      "lat": 7.067445,
+      "lon": 6.267666
     },
-    "Wuse, Abuja, Nigeria": {
-      "lat": 9.0620454,
-      "lon": 7.4665551
+    "Ikole, Ekiti, Nigeria": {
+      "lat": 7.8831532,
+      "lon": 5.5156487
     },
-    "Kubwa, Abuja, Nigeria": {
-      "lat": 9.1526752,
-      "lon": 7.3410781
+    "Ise-Ekiti, Ekiti, Nigeria": {
+      "lat": 7.4632,
+      "lon": 5.4281
     },
-    "Gwagwalada, Abuja, Nigeria": {
+    "Otun-Ekiti, Ekiti, Nigeria": {
+      "lat": 7.9866265,
+      "lon": 5.1256156
+    },
+    "Oji River, Enugu, Nigeria": {
+      "lat": 6.1654933,
+      "lon": 7.3030229
+    },
+    "Bwari, FCT, Nigeria": {
+      "lat": 9.2357478,
+      "lon": 7.4718746
+    },
+    "Gwagwalada, FCT, Nigeria": {
       "lat": 8.9360261,
       "lon": 7.0859144
     },
-    "Potiskum, Yobe, Nigeria": {
-      "lat": 11.7122553,
-      "lon": 11.0762744
+    "Mbaise, Imo, Nigeria": {
+      "lat": 5.4188933,
+      "lon": 7.2606702
     },
-    "Gashua, Yobe, Nigeria": {
-      "lat": 12.8728546,
-      "lon": 11.0387809
+    "Mbano, Imo, Nigeria": {
+      "lat": 5.6882541,
+      "lon": 7.3001814
     },
-    "Nguru, Yobe, Nigeria": {
-      "lat": 12.875615,
-      "lon": 10.4540091
+    "Bichi, Kano, Nigeria": {
+      "lat": 12.2334,
+      "lon": 8.24026
     },
-    "Biu, Borno, Nigeria": {
-      "lat": 10.6146098,
-      "lon": 12.1909612
+    "Daura, Katsina, Nigeria": {
+      "lat": 13.035917,
+      "lon": 8.319388
     },
-    "Gwoza, Borno, Nigeria": {
-      "lat": 11.0831008,
-      "lon": 13.6941974
+    "Jega, Kebbi, Nigeria": {
+      "lat": 12.1012026,
+      "lon": 4.4659199
+    },
+    "Isanlu, Kogi, Nigeria": {
+      "lat": 8.266667,
+      "lon": 5.8
+    },
+    "Obajana, Kogi, Nigeria": {
+      "lat": 7.9218681,
+      "lon": 6.4300549
     },
     "Okene, Kogi, Nigeria": {
       "lat": 7.4610396,
       "lon": 6.398817
     },
-    "Ankpa, Kogi, Nigeria": {
-      "lat": 7.4693182,
-      "lon": 7.6191528
+    "Ajasse Ipo, Kwara, Nigeria": {
+      "lat": 8.241658,
+      "lon": 4.810959
     },
-    "Idah, Kogi, Nigeria": {
-      "lat": 7.1099854,
-      "lon": 6.7340488
+    "Ajangbadi, Lagos, Nigeria": {
+      "lat": 6.474256,
+      "lon": 3.179207
+    },
+    "Ibeju-Lekki, Lagos, Nigeria": {
+      "lat": 6.4711251,
+      "lon": 3.8147504
     },
     "Keffi, Nasarawa, Nigeria": {
       "lat": 8.8453176,
       "lon": 7.876834
     },
-    "Brass, Bayelsa, Nigeria": {
-      "lat": 4.5121961,
-      "lon": 6.4818845
+    "Kuta, Niger, Nigeria": {
+      "lat": 9.8702549,
+      "lon": 6.7079338
     },
-    "Sagbama, Bayelsa, Nigeria": {
-      "lat": 5.0969489,
-      "lon": 6.1267442
+    "Mokwa, Niger, Nigeria": {
+      "lat": 9.1218968,
+      "lon": 5.3232819
     },
-    "Eket, Akwa Ibom, Nigeria": {
-      "lat": 4.6360066,
-      "lon": 7.9575416
+    "Atan, Ogun, Nigeria": {
+      "lat": 6.660529,
+      "lon": 3.0902938
     },
-    "Ota, Ogun, Nigeria": {
-      "lat": 6.6845264,
-      "lon": 3.2330105
+    "Ayetoro, Ogun, Nigeria": {
+      "lat": 6.8312935,
+      "lon": 3.5018956
     },
-    "Ikere-Ekiti, Ekiti, Nigeria": {
-      "lat": 7.4929347,
-      "lon": 5.2345969
+    "Ilaro, Ogun, Nigeria": {
+      "lat": 6.886528,
+      "lon": 3.020501
+    },
+    "Igbara-Oke, Ondo, Nigeria": {
+      "lat": 7.4097657,
+      "lon": 5.058691
+    },
+    "Okitipupa, Ondo, Nigeria": {
+      "lat": 6.5654448,
+      "lon": 4.7294512
+    },
+    "Owo, Ondo, Nigeria": {
+      "lat": 7.1962012,
+      "lon": 5.5868016
+    },
+    "Ejigbo, Osun, Nigeria": {
+      "lat": 7.8999894,
+      "lon": 4.3167086
+    },
+    "Ile-Ogbo, Osun, Nigeria": {
+      "lat": 7.616667,
+      "lon": 4.25
+    },
+    "Eruwa, Oyo, Nigeria": {
+      "lat": 7.533333,
+      "lon": 3.416667
+    },
+    "Igbeti, Oyo, Nigeria": {
+      "lat": 8.7533071,
+      "lon": 4.1297318
+    },
+    "Iseyin, Oyo, Nigeria": {
+      "lat": 7.9710106,
+      "lon": 3.5956141
+    },
+    "Bori, Rivers, Nigeria": {
+      "lat": 4.6748179,
+      "lon": 7.3656129
+    },
+    "Elele, Rivers, Nigeria": {
+      "lat": 5.101667,
+      "lon": 6.814167
+    },
+    "Igwuruta, Rivers, Nigeria": {
+      "lat": 4.9543686,
+      "lon": 7.0126725
+    },
+    "Obigbo, Rivers, Nigeria": {
+      "lat": 4.8814078,
+      "lon": 7.1334475
+    },
+    "Zing, Taraba, Nigeria": {
+      "lat": 8.8585802,
+      "lon": 11.7650828
     }
   }
 }
