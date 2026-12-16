@@ -176,6 +176,15 @@ LOCATIONS = [
   "Obigbo, Rivers, Nigeria",
   "Zing, Taraba, Nigeria"
 ]
+
+# Fallback coordinates for locations that Nominatim fails to geocode
+FALLBACK_COORDINATES = {
+    "Anyigba, Kogi, Nigeria": {"lat": 7.4934, "lon": 7.1736},
+    "Madalla, Niger, Nigeria": {"lat": 9.1044, "lon": 7.2133},
+    "Patigi, Kwara, Nigeria": {"lat": 8.7285, "lon": 5.7556},
+    "Ijebu-Jesa, Osun, Nigeria": {"lat": 7.6828, "lon": 4.8144},
+}
+
 # Cache settings
 LOCATION_CACHE_FILE = "location_cache.json"
 FORECAST_CACHE_FILE = "forecast_cache.json"
@@ -278,24 +287,38 @@ def save_historical_csv(historical_data):
 # GEOCODING
 # =========================
 def build_location_cache():
-    """Geocode all locations and save to cache."""
+    """Geocode all locations and save to cache, reusing existing entries and fallbacks."""
     logging.info("Building location cache...")
+    existing_locations = load_json(LOCATION_CACHE_FILE).get("locations", {})
     geolocator = Nominatim(user_agent="weather_monitor_github_action")
     cache = {"version": hash_locations(LOCATIONS), "locations": {}}
 
     for place in LOCATIONS:
+        if place in existing_locations:
+            cache["locations"][place] = existing_locations[place]
+            continue
+
         try:
             logging.info(f"Geocoding: {place}")
             location = geolocator.geocode(place, timeout=10)
             if location:
                 cache["locations"][place] = {"lat": location.latitude, "lon": location.longitude}
+            elif place in FALLBACK_COORDINATES:
+                logging.info(f"Using fallback coordinates for: {place}")
+                cache["locations"][place] = FALLBACK_COORDINATES[place]
             else:
                 logging.warning(f"Could not geocode: {place}")
             time.sleep(1)  # Respect Nominatim rate limit
         except (GeocoderTimedOut, GeocoderUnavailable) as e:
             logging.error(f"Geocoding timeout/unavailable for {place}: {e}")
+            if place in FALLBACK_COORDINATES:
+                logging.info(f"Using fallback coordinates for: {place}")
+                cache["locations"][place] = FALLBACK_COORDINATES[place]
         except Exception as e:
             logging.error(f"Geocoding error for {place}: {e}")
+            if place in FALLBACK_COORDINATES:
+                logging.info(f"Using fallback coordinates for: {place}")
+                cache["locations"][place] = FALLBACK_COORDINATES[place]
 
     save_json(LOCATION_CACHE_FILE, cache)
     logging.info("Location cache built.")
