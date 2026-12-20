@@ -6,6 +6,7 @@ import csv
 import logging
 import hashlib
 import requests
+from collections import deque
 from datetime import datetime, timezone
 from geopy.geocoders import Nominatim
 from geopy.exc import GeocoderTimedOut, GeocoderUnavailable
@@ -344,6 +345,43 @@ def get_location_cache():
 # =========================
 # WEATHER & FORECAST
 # =========================
+# Free tier allows 60 calls/minute; stay safely under it with both a per-minute cap and spacing.
+MAX_CALLS_PER_MINUTE = 50
+MIN_CALL_INTERVAL = 1.1
+_request_timestamps = deque()
+
+
+def _openweather_get(url, params, timeout=10):
+    """Perform a rate-limited GET request to OpenWeatherMap (< 60 rpm)."""
+    now = time.monotonic()
+
+    if _request_timestamps:
+        elapsed_since_last = now - _request_timestamps[-1]
+        if elapsed_since_last < MIN_CALL_INTERVAL:
+            time.sleep(MIN_CALL_INTERVAL - elapsed_since_last)
+            now = time.monotonic()
+
+    while len(_request_timestamps) >= MAX_CALLS_PER_MINUTE:
+        oldest = _request_timestamps[0]
+        window_elapsed = now - oldest
+        if window_elapsed < 60.0:
+            time.sleep(60.0 - window_elapsed + 0.1)
+            now = time.monotonic()
+        else:
+            _request_timestamps.popleft()
+
+    _request_timestamps.append(time.monotonic())
+    response = requests.get(url, params=params, timeout=timeout)
+
+    if response.status_code == 429:
+        logging.warning("OpenWeatherMap rate limit (429) hit. Waiting 65s before retrying...")
+        time.sleep(65)
+        _request_timestamps.append(time.monotonic())
+        response = requests.get(url, params=params, timeout=timeout)
+
+    return response
+
+
 def fetch_weather(lat, lon):
     """Fetch current weather from OpenWeatherMap."""
     if not API_KEY:
@@ -354,7 +392,7 @@ def fetch_weather(lat, lon):
         url = "https://api.openweathermap.org/data/2.5/weather"
         params = {"lat": lat, "lon": lon, "appid": API_KEY, "units": "metric"}
         
-        response = requests.get(url, params=params, timeout=10)
+        response = _openweather_get(url, params=params, timeout=10)
         response.raise_for_status()
         
         data = response.json()
@@ -386,7 +424,7 @@ def fetch_air_pollution(lat, lon):
     try:
         url = "https://api.openweathermap.org/data/2.5/air_pollution"
         params = {"lat": lat, "lon": lon, "appid": API_KEY}
-        response = requests.get(url, params=params, timeout=10)
+        response = _openweather_get(url, params=params, timeout=10)
         response.raise_for_status()
         data = response.json()
         return data["list"][0]["main"]["aqi"]
@@ -400,7 +438,7 @@ def fetch_uv_index(lat, lon):
     try:
         url = "https://api.openweathermap.org/data/2.5/uvi"
         params = {"lat": lat, "lon": lon, "appid": API_KEY}
-        response = requests.get(url, params=params, timeout=10)
+        response = _openweather_get(url, params=params, timeout=10)
         response.raise_for_status()
         data = response.json()
         return data.get("value", 0)
@@ -431,7 +469,7 @@ def fetch_rain_probability(lat, lon, place):
         url = "https://api.openweathermap.org/data/2.5/forecast"
         params = {"lat": lat, "lon": lon, "appid": API_KEY, "units": "metric"}
         
-        response = requests.get(url, params=params, timeout=10)
+        response = _openweather_get(url, params=params, timeout=10)
         response.raise_for_status()
         
         data = response.json()
