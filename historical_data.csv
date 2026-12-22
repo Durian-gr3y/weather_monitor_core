@@ -82625,3 +82625,160 @@ timestamp,place,temp,feels_like,humidity,wind_speed,clouds,description,rain_prob
 2026-12-22T15:57:10.242217+00:00,"Madalla, Niger, Nigeria",36.55,35.39,23,2.57,9,Haze,0,LOW,0,5,10.13
 2026-12-22T15:57:10.242217+00:00,"Patigi, Kwara, Nigeria",37.32,34.62,12,1.24,5,Clear sky,0,LOW,0,5,10.17
 2026-12-22T15:57:10.242217+00:00,"Ijebu-Jesa, Osun, Nigeria",34.61,32.26,16,1.54,1,Clear sky,0,LOW,0,5,10.39
+2026-12-22T21:35:07.608516+00:00,"Aba, Abia, Nigeria",27.28,29.43,71,2.82,0,Clear sky,0,LOW,0,4,10.93
+2026-12-22T21:35:07.608516+00:00,"Umuahia, Abia, Nigeria",26.05,26.05,70,3.6,0,Clear sky,0,LOW,0,4,10.93
+2026-12-22T21:35:07.608516+00:00,"Mubi, Adamawa, Nigeria",23.26,22.29,25,3.01,14,Few clouds,0,LOW,0,5,9.82
+2026-12-22T21:35:07.608516+00:00,"Yola, Adamawa, Nigeria",26.11,26.11,22,1.36,5,Clear sky,0,LOW,0,5,10.31
+2026-12-22T21:35:07.608516+00:00,"Eket, Akwa Ibom, Nigeria",26.59,26.59,82,3.07,0,Clear sky,0,LOW,0,3,10.89
+2026-12-22T21:35:07.608516+00:00,"Ikot Ekpene, Akwa Ibom, Nigeria",26.41,26.41,76,3.49,0,Clear sky,0,LOW,0,4,10.92
+2026-12-22T21:35:07.608516+00:00,"Uyo, Akwa Ibom, Nigeria",26.51,26.51,79,2.97,0,Clear sky,0,LOW,0,3,10.88
+2026-12-22T21:35:07.608516+00:00,"Awka, Anambra, Nigeria",28.69,28.07,37,1.63,0,Clear sky,0,LOW,0,5,10.82
+2026-12-22T21:35:07.608516+00:00,"Bauchi, Bauchi, Nigeria",21.68,20.48,22,1.19,12,Few clouds,0,LOW,0,5,9.89
+2026-12-22T21:35:07.608516+00:00,"Tafawa Balewa, Bauchi, Nigeria",23.16,22.21,26,1.66,24,Few clouds,0,LOW,0,5,10.11
+2026-12-22T21:35:07.608516+00:00,"Yenagoa, Bayelsa, Nigeria",26.84,29.39,80,2.27,1,Clear sky,0,LOW,0,4,10.91
+2026-12-22T21:35:07.608516+00:00,"Gboko, Benue, Nigeria",30.07,28.33,21,0.36,2,Clear sky,0,LOW,0,5,10.54
+2026-12-22T21:35:07.608516+00:00,"Makurdi, Benue, Nigeria",29.31,27.83,24,0.56,1,Clear sky,0,LOW,0,5,10.39
+2026-12-22T21:35:07.608516+00:00,"Oju, Benue, Nigeria",29.84,28.68,31,1.23,0,Clear sky,0,LOW,0,5,10.67
+2026-12-22T21:35:07.608516+00:00,"Otukpo, Benue, Nigeria",27.62,26.96,33,1.5,1,Clear sky,0,LOW,0,5,10.56
+2026-12-22T21:35:07.608516+00:00,"Zaki-Biam, Benue, Nigeria",27.46,26.5,24,0.58,2,Clear sky,0,LOW,0,5,10.4
+2026-12-22T21:35:07.608516+00:00,"Calabar, Cross River, Nigeria",26.43,26.43,77,1.51,0,Clear sky,0,LOW,0,3,10.83
+2026-12-22T21:35:07.608516+00:00,"Ikom, Cross River, Nigeria",27.35,27.49,46,1.98,0,Clear sky,0,LOW,0,4,10.9
+2026-12-22T21:35:07.608516+00:00,"Obudu, Cross River, Nigeria",27.96,27.11,31,0.98,0,Clear sky,0,LOW,0,5,10.9
+2026-12-22T21:35:07.608516+00:00,"Abraka, Delta, Nigeria",26.14,26.14,80,1.39,0,Clear sky,0,LOW,0,5,10.83
+2026-12-22T21:35:07.608516+00:00,"Asaba, Delta, Nigeria",28.07,27.59,38,2.27,0,Clear sky,0,LOW,0,5,10.8
+2026-12-22T21:35:07.608516+00:00,"Oghara, Delta, Nigeria",26.94,29.34,77,1.78,0,Clear sky,0,LOW,0,5,10.83
+2026-12-22T21:35:07.608516+00:00,"Ughelli, Delta, Nigeria",27,29.93,82,2.04,0,Clear sky,0,LOW,0,5,10.82
+2026-12-22T21:35:07.608516+00:00,"Warri, Delta, Nigeria",27.31,30.44,80,1.91,0,Clear sky,0,LOW,0,5,10.76
+2026-12-22T21:35:07.608516+00:00,"Abakaliki, Ebonyi, Nigeria",29.85,29.3,38,1.69,0,Clear sky,0,LOW,0,5,10.74
+2026-12-22T21:35:07.608516+00:00,"Afikpo, Ebonyi, Nigeria",28.92,28.9,44,3.85,0,Clear sky,0,LOW,0,4,10.82
+2026-12-22T21:35:07.608516+00:00,"Benin City, Edo, Nigeria",25.12,25.88,84,1.31,0,Clear sky,0,LOW,0,5,10.6
+2026-12-22T21:35:07.608516+00:00,"Igarra, Edo, Nigeria",27.83,26.74,24,0.71,0,Clear sky,0,LOW,0,5,10.59
+2026-12-22T21:35:07.608516+00:00,"Igueben, Edo, Nigeria",24.91,24.53,41,1.65,0,Clear sky,0,LOW,0,5,10.65
+2026-12-22T21:35:07.608516+00:00,"Okada, Edo, Nigeria",25.08,25.84,84,1.78,0,Clear sky,0,LOW,0,5,10.48
+2026-12-22T21:35:07.608516+00:00,"Ado Ekiti, Ekiti, Nigeria",25.02,24.31,28,1.14,0,Clear sky,0,LOW,0,5,10.45
+2026-12-22T21:35:07.608516+00:00,"Enugu, Enugu, Nigeria",28.43,27.98,39,0.86,0,Clear sky,0,LOW,0,5,10.71
+2026-12-22T21:35:07.608516+00:00,"Nsukka, Enugu, Nigeria",26.07,26.07,39,1.54,0,Clear sky,0,LOW,0,5,10.7
+2026-12-22T21:35:07.608516+00:00,"Abaji, FCT, Nigeria",29.03,27.51,21,1.62,2,Clear sky,0,LOW,0,5,10.18
+2026-12-22T21:35:07.608516+00:00,"Abuja, FCT, Nigeria",28.14,26.96,24,1.11,6,Clear sky,0,LOW,0,5,10.24
+2026-12-22T21:35:07.608516+00:00,"Gombe, Gombe, Nigeria",23.96,22.93,20,3.32,5,Clear sky,0,LOW,0,5,9.72
+2026-12-22T21:35:07.608516+00:00,"Kaltungo, Gombe, Nigeria",24.87,23.93,20,2.86,4,Clear sky,0,LOW,0,5,9.89
+2026-12-22T21:35:07.608516+00:00,"Owerri, Imo, Nigeria",27.01,29.04,72,2.57,0,Clear sky,0,LOW,0,5,10.96
+2026-12-22T21:35:07.608516+00:00,"Dutse, Jigawa, Nigeria",23.26,22.11,18,3.46,69,Broken clouds,0,LOW,0,5,9.36
+2026-12-22T21:35:07.608516+00:00,"Hadejia, Jigawa, Nigeria",24.2,23.04,14,3.64,28,Scattered clouds,0,LOW,0,5,8.92
+2026-12-22T21:35:07.608516+00:00,"Kazaure, Jigawa, Nigeria",22.38,21.12,17,3.06,25,Scattered clouds,0,LOW,0,5,8.95
+2026-12-22T21:35:07.608516+00:00,"Kaduna, Kaduna, Nigeria",21.76,20.67,26,1.93,40,Scattered clouds,0,LOW,0,5,9.77
+2026-12-22T21:35:07.608516+00:00,"Kafanchan, Kaduna, Nigeria",24.15,23.4,30,1.58,20,Few clouds,0,LOW,0,5,10.26
+2026-12-22T21:35:07.608516+00:00,"Saminaka, Kaduna, Nigeria",22.6,21.49,22,1.74,15,Few clouds,0,LOW,0,5,9.98
+2026-12-22T21:35:07.608516+00:00,"Zaria, Kaduna, Nigeria",22.32,21.16,21,4.24,53,Broken clouds,0,LOW,0,5,9.66
+2026-12-22T21:35:07.608516+00:00,"Kano, Kano, Nigeria",24.6,23.56,17,3.31,72,Broken clouds,0,LOW,0,5,9.33
+2026-12-22T21:35:07.608516+00:00,"Funtua, Katsina, Nigeria",22.16,21.01,22,3.36,24,Few clouds,0,LOW,0,5,9.54
+2026-12-22T21:35:07.608516+00:00,"Katsina, Katsina, Nigeria",22.92,21.63,14,3.69,39,Scattered clouds,0,LOW,0,5,8.83
+2026-12-22T21:35:07.608516+00:00,"Argungu, Kebbi, Nigeria",24.5,23.35,13,3.88,70,Broken clouds,0,LOW,0,5,8.49
+2026-12-22T21:35:07.608516+00:00,"Birnin Kebbi, Kebbi, Nigeria",24.64,23.5,13,4,90,Overcast clouds,0,LOW,0,5,8.62
+2026-12-22T21:35:07.608516+00:00,"Kamba, Kebbi, Nigeria",25.68,24.67,14,4.13,38,Scattered clouds,0,LOW,0,5,8.91
+2026-12-22T21:35:07.608516+00:00,"Yauri, Kebbi, Nigeria",26.89,25.91,16,2.78,18,Few clouds,0,LOW,0,5,9.24
+2026-12-22T21:35:07.608516+00:00,"Zuru, Kebbi, Nigeria",25.03,24.01,16,2.73,55,Broken clouds,0,LOW,0,5,9.11
+2026-12-22T21:35:07.608516+00:00,"Ankpa, Kogi, Nigeria",25.72,25.18,32,1.07,0,Clear sky,0,LOW,0,5,10.64
+2026-12-22T21:35:07.608516+00:00,"Egbe, Kogi, Nigeria",27.74,26.59,21,0.74,0,Clear sky,0,LOW,0,5,10.35
+2026-12-22T21:35:07.608516+00:00,"Idah, Kogi, Nigeria",29.09,28.07,32,1.71,0,Clear sky,0,LOW,0,5,10.53
+2026-12-22T21:35:07.608516+00:00,"Kabba, Kogi, Nigeria",27.37,26.38,22,0.79,2,Clear sky,0,LOW,0,5,10.56
+2026-12-22T21:35:07.608516+00:00,"Lokoja, Kogi, Nigeria",30.63,28.76,20,1.55,3,Clear sky,0,LOW,0,5,10.52
+2026-12-22T21:35:07.608516+00:00,"Ilorin, Kwara, Nigeria",29.58,27.86,18,1.76,3,Clear sky,0,LOW,0,5,10.27
+2026-12-22T21:35:07.608516+00:00,"Jebba, Kwara, Nigeria",28.31,26.94,19,1.66,10,Clear sky,0,LOW,0,5,10.01
+2026-12-22T21:35:07.608516+00:00,"Lafiagi, Kwara, Nigeria",27.15,26.21,21,1.7,25,Scattered clouds,0,LOW,0,5,10.05
+2026-12-22T21:35:07.608516+00:00,"Ajegunle, Lagos, Nigeria",29.36,33.33,69,3.43,0,Clear sky,0,LOW,0,3,10.84
+2026-12-22T21:35:07.608516+00:00,"Badagry, Lagos, Nigeria",26.87,29.9,85,2,0,Clear sky,0,LOW,0,2,10.83
+2026-12-22T21:35:07.608516+00:00,"Ikeja, Lagos, Nigeria",28.35,31.67,72,2.55,0,Clear sky,0,LOW,0,3,10.73
+2026-12-22T21:35:07.608516+00:00,"Ikorodu, Lagos, Nigeria",27.86,31.05,75,2.2,0,Clear sky,0,LOW,0,3,10.73
+2026-12-22T21:35:07.608516+00:00,"Ikotun, Lagos, Nigeria",28.39,31.75,72,2.55,0,Clear sky,0,LOW,0,3,10.73
+2026-12-22T21:35:07.608516+00:00,"Akwanga, Nasarawa, Nigeria",23.95,23.24,32,1.77,26,Scattered clouds,0,LOW,0,5,10.21
+2026-12-22T21:35:07.608516+00:00,"Karu, Nasarawa, Nigeria",28.4,27.14,24,1.2,2,Clear sky,0,LOW,0,5,10.23
+2026-12-22T21:35:07.608516+00:00,"Lafia, Nasarawa, Nigeria",28.85,27.51,25,0.29,24,Few clouds,0,LOW,0,5,10.18
+2026-12-22T21:35:07.608516+00:00,"Bida, Niger, Nigeria",28.5,27.09,20,1.43,6,Clear sky,0,LOW,0,5,9.98
+2026-12-22T21:35:07.608516+00:00,"Kontagora, Niger, Nigeria",26.93,25.99,18,2.49,68,Broken clouds,0,LOW,0,5,9.52
+2026-12-22T21:35:07.608516+00:00,"Minna, Niger, Nigeria",28.47,27.1,21,0.75,8,Clear sky,0,LOW,0,5,9.82
+2026-12-22T21:35:07.608516+00:00,"New Bussa, Niger, Nigeria",27.46,26.68,29,2.66,49,Scattered clouds,0,LOW,0,5,9.73
+2026-12-22T21:35:07.608516+00:00,"Zungeru, Niger, Nigeria",27.87,26.65,20,2.67,38,Scattered clouds,0,LOW,0,5,9.65
+2026-12-22T21:35:07.608516+00:00,"Abeokuta, Ogun, Nigeria",27.05,29.38,75,2.85,1,Clear sky,0,LOW,0,3,10.57
+2026-12-22T21:35:07.608516+00:00,"Ifo, Ogun, Nigeria",26.37,26.37,81,1.98,0,Clear sky,0,LOW,0,3,10.65
+2026-12-22T21:35:07.608516+00:00,"Ijebu Ode, Ogun, Nigeria",25.37,26.26,88,1.5,0,Clear sky,0,LOW,0,4,10.55
+2026-12-22T21:35:07.608516+00:00,"Ota, Ogun, Nigeria",26.21,26.21,86,1.51,0,Clear sky,0,LOW,0,3,10.76
+2026-12-22T21:35:07.608516+00:00,"Sagamu, Ogun, Nigeria",26.8,29.22,79,1.42,0,Clear sky,0,LOW,0,4,10.62
+2026-12-22T21:35:07.608516+00:00,"Akungba Akoko, Ondo, Nigeria",26.16,26.16,26,1.21,0,Clear sky,0,LOW,0,5,10.49
+2026-12-22T21:35:07.608516+00:00,"Akure, Ondo, Nigeria",25.32,24.72,31,0.48,0,Clear sky,0,LOW,0,5,10.48
+2026-12-22T21:35:07.608516+00:00,"Ondo, Ondo, Nigeria",22.94,23.2,73,0.54,0,Clear sky,0,LOW,0,5,10.46
+2026-12-22T21:35:07.608516+00:00,"Ore, Ondo, Nigeria",24.47,25.37,92,0.71,0,Clear sky,0,LOW,0,5,10.48
+2026-12-22T21:35:07.608516+00:00,"Ikire, Osun, Nigeria",24.9,24.88,55,1.85,1,Clear sky,0,LOW,0,5,10.44
+2026-12-22T21:35:07.608516+00:00,"Ila Orangun, Osun, Nigeria",26.94,26.08,21,1.41,2,Clear sky,0,LOW,0,5,10.31
+2026-12-22T21:35:07.608516+00:00,"Ile-Ife, Osun, Nigeria",23.93,23.5,43,1.03,0,Clear sky,0,LOW,0,5,10.42
+2026-12-22T21:35:07.608516+00:00,"Osogbo, Osun, Nigeria",26.82,26.03,22,1.43,2,Clear sky,0,LOW,0,5,10.3
+2026-12-22T21:35:07.608516+00:00,"Ibadan, Oyo, Nigeria",26.85,27.57,55,2.81,0,Clear sky,0,LOW,0,4,10.48
+2026-12-22T21:35:07.608516+00:00,"Igboho, Oyo, Nigeria",26.92,25.98,18,1.82,12,Few clouds,0,LOW,0,5,10.24
+2026-12-22T21:35:07.608516+00:00,"Ogbomosho, Oyo, Nigeria",28.28,26.94,20,1.95,2,Clear sky,0,LOW,0,5,10.29
+2026-12-22T21:35:07.608516+00:00,"Okeho, Oyo, Nigeria",29.22,27.58,18,1,24,Few clouds,0,LOW,0,5,10.26
+2026-12-22T21:35:07.608516+00:00,"Oyo, Oyo, Nigeria",28.99,27.48,21,1.27,3,Clear sky,0,LOW,0,5,10.3
+2026-12-22T21:35:07.608516+00:00,"Saki, Oyo, Nigeria",27.63,26.45,18,2.19,6,Clear sky,0,LOW,0,5,10.24
+2026-12-22T21:35:07.608516+00:00,"Jos, Plateau, Nigeria",20.49,19.27,26,2.4,18,Few clouds,0,LOW,0,5,10.37
+2026-12-22T21:35:07.608516+00:00,"Port Harcourt, Rivers, Nigeria",27.57,30.43,75,2.73,0,Clear sky,0,LOW,0,4,10.95
+2026-12-22T21:35:07.608516+00:00,"Sokoto, Sokoto, Nigeria",23.47,22.21,13,3.57,63,Broken clouds,0,LOW,0,5,8.36
+2026-12-22T21:35:07.608516+00:00,"Jalingo, Taraba, Nigeria",25.99,25.99,21,1.75,29,Scattered clouds,0,LOW,0,5,10.31
+2026-12-22T21:35:07.608516+00:00,"Mutum Biyu, Taraba, Nigeria",26.7,25.99,23,2.19,33,Scattered clouds,0,LOW,0,5,10.18
+2026-12-22T21:35:07.608516+00:00,"Ohafia, Abia, Nigeria",25.36,25.94,76,3.12,0,Clear sky,0,LOW,0,4,10.86
+2026-12-22T21:35:07.608516+00:00,"Ikot Abasi, Akwa Ibom, Nigeria",26.53,26.53,83,3.02,0,Clear sky,0,LOW,0,3,10.93
+2026-12-22T21:35:07.608516+00:00,"Aguleri, Anambra, Nigeria",27.94,27.31,35,1.08,0,Clear sky,0,LOW,0,5,10.67
+2026-12-22T21:35:07.608516+00:00,"Nnewi, Anambra, Nigeria",27.55,27.23,39,3.23,0,Clear sky,0,LOW,0,5,10.83
+2026-12-22T21:35:07.608516+00:00,"Uga, Anambra, Nigeria",25.46,25.65,61,3.23,0,Clear sky,0,LOW,0,5,10.93
+2026-12-22T21:35:07.608516+00:00,"Katsina-Ala, Benue, Nigeria",26.28,26.28,26,1.08,1,Clear sky,0,LOW,0,5,10.56
+2026-12-22T21:35:07.608516+00:00,"Ugbokolo, Benue, Nigeria",26.95,26.64,36,1.65,0,Clear sky,0,LOW,0,5,10.58
+2026-12-22T21:35:07.608516+00:00,"Akamkpa, Cross River, Nigeria",24.94,25.63,82,1.56,25,Scattered clouds,0,LOW,0,4,10.96
+2026-12-22T21:35:07.608516+00:00,"Obubra, Cross River, Nigeria",27.51,28.32,55,6.52,0,Clear sky,0,LOW,0,4,10.79
+2026-12-22T21:35:07.608516+00:00,"Ogoja, Cross River, Nigeria",29.06,28.41,37,0.58,0,Clear sky,0,LOW,0,5,10.72
+2026-12-22T21:35:07.608516+00:00,"Agbor, Delta, Nigeria",24.04,24.54,78,1.45,0,Clear sky,0,LOW,0,5,10.7
+2026-12-22T21:35:07.608516+00:00,"Ibusa, Delta, Nigeria",25.48,25.62,59,1.75,0,Clear sky,0,LOW,0,5,10.8
+2026-12-22T21:35:07.608516+00:00,"Kwale, Delta, Nigeria",26.21,26.21,80,1.95,0,Clear sky,0,LOW,0,5,10.86
+2026-12-22T21:35:07.608516+00:00,"Oleh, Delta, Nigeria",25.77,26.67,87,1.6,0,Clear sky,0,LOW,0,5,10.84
+2026-12-22T21:35:07.608516+00:00,"Patani, Delta, Nigeria",25.94,26.84,86,1.62,0,Clear sky,0,LOW,0,5,10.85
+2026-12-22T21:35:07.608516+00:00,"Onueke, Ebonyi, Nigeria",27.88,28.49,52,5.57,0,Clear sky,0,LOW,0,4,10.78
+2026-12-22T21:35:07.608516+00:00,"Afuze, Edo, Nigeria",25.36,24.97,39,2.31,0,Clear sky,0,LOW,0,5,10.55
+2026-12-22T21:35:07.608516+00:00,"Agenebode, Edo, Nigeria",28.5,27.64,33,1.39,0,Clear sky,0,LOW,0,5,10.53
+2026-12-22T21:35:07.608516+00:00,"Auchi, Edo, Nigeria",28.19,27.28,31,1.27,0,Clear sky,0,LOW,0,5,10.57
+2026-12-22T21:35:07.608516+00:00,"Ikole, Ekiti, Nigeria",25.69,24.92,23,0.94,0,Clear sky,0,LOW,0,5,10.5
+2026-12-22T21:35:07.608516+00:00,"Ise-Ekiti, Ekiti, Nigeria",24.68,24.01,31,1.04,0,Clear sky,0,LOW,0,5,10.49
+2026-12-22T21:35:07.608516+00:00,"Otun-Ekiti, Ekiti, Nigeria",24.79,23.95,24,1.02,2,Clear sky,0,LOW,0,5,10.41
+2026-12-22T21:35:07.608516+00:00,"Oji River, Enugu, Nigeria",27.45,27.39,43,2.61,0,Clear sky,0,LOW,0,5,10.85
+2026-12-22T21:35:07.608516+00:00,"Bwari, FCT, Nigeria",25.23,24.46,25,1.19,6,Clear sky,0,LOW,0,5,10.24
+2026-12-22T21:35:07.608516+00:00,"Gwagwalada, FCT, Nigeria",30.01,28.32,22,0.31,4,Clear sky,0,LOW,0,5,10.25
+2026-12-22T21:35:07.608516+00:00,"Mbaise, Imo, Nigeria",25.94,26.57,76,2.34,0,Clear sky,0,LOW,0,5,10.95
+2026-12-22T21:35:07.608516+00:00,"Mbano, Imo, Nigeria",25.88,26.48,75,3.25,0,Clear sky,0,LOW,0,5,10.93
+2026-12-22T21:35:07.608516+00:00,"Bichi, Kano, Nigeria",22.49,21.29,19,3.68,45,Scattered clouds,0,LOW,0,5,9.29
+2026-12-22T21:35:07.608516+00:00,"Daura, Katsina, Nigeria",21.78,20.38,14,3.87,43,Scattered clouds,0,LOW,0,5,8.68
+2026-12-22T21:35:07.608516+00:00,"Jega, Kebbi, Nigeria",23.87,22.7,15,3.77,42,Scattered clouds,0,LOW,0,5,8.72
+2026-12-22T21:35:07.608516+00:00,"Isanlu, Kogi, Nigeria",27.57,26.45,20,1.97,4,Clear sky,0,LOW,0,5,10.29
+2026-12-22T21:35:07.608516+00:00,"Obajana, Kogi, Nigeria",29.3,27.69,20,1.67,2,Clear sky,0,LOW,0,5,10.52
+2026-12-22T21:35:07.608516+00:00,"Okene, Kogi, Nigeria",28.12,26.98,25,0.9,0,Clear sky,0,LOW,0,5,10.58
+2026-12-22T21:35:07.608516+00:00,"Ajasse Ipo, Kwara, Nigeria",27.32,26.32,21,1.37,3,Clear sky,0,LOW,0,5,10.31
+2026-12-22T21:35:07.608516+00:00,"Ajangbadi, Lagos, Nigeria",26.59,26.59,88,2.14,0,Clear sky,0,LOW,0,2,10.84
+2026-12-22T21:35:07.608516+00:00,"Ibeju-Lekki, Lagos, Nigeria",26.38,26.38,90,1.98,0,Clear sky,0,LOW,0,4,10.8
+2026-12-22T21:35:07.608516+00:00,"Keffi, Nasarawa, Nigeria",27.84,26.78,25,1.19,1,Clear sky,0,LOW,0,5,10.23
+2026-12-22T21:35:07.608516+00:00,"Kuta, Niger, Nigeria",26.78,25.98,21,2.35,30,Scattered clouds,0,LOW,0,5,9.73
+2026-12-22T21:35:07.608516+00:00,"Mokwa, Niger, Nigeria",26.26,26.26,21,2.28,6,Clear sky,0,LOW,0,5,9.96
+2026-12-22T21:35:07.608516+00:00,"Atan, Ogun, Nigeria",27.84,32.76,87,1.82,0,Clear sky,0,LOW,0,2,10.76
+2026-12-22T21:35:07.608516+00:00,"Ayetoro, Ogun, Nigeria",26.45,26.45,82,1.33,0,Clear sky,0,LOW,0,3,10.62
+2026-12-22T21:35:07.608516+00:00,"Ilaro, Ogun, Nigeria",25.81,26.61,83,2.22,0,Clear sky,0,LOW,0,2,10.65
+2026-12-22T21:35:07.608516+00:00,"Igbara-Oke, Ondo, Nigeria",23.99,23.36,35,0.81,0,Clear sky,0,LOW,0,5,10.48
+2026-12-22T21:35:07.608516+00:00,"Okitipupa, Ondo, Nigeria",24.58,25.6,96,0.55,0,Clear sky,0,LOW,0,5,10.53
+2026-12-22T21:35:07.608516+00:00,"Owo, Ondo, Nigeria",24.88,24.36,36,1.11,0,Clear sky,0,LOW,0,5,10.49
+2026-12-22T21:35:07.608516+00:00,"Ejigbo, Osun, Nigeria",25.75,25.01,24,0.54,3,Clear sky,0,LOW,0,5,10.3
+2026-12-22T21:35:07.608516+00:00,"Ile-Ogbo, Osun, Nigeria",25.76,25.25,33,1.32,1,Clear sky,0,LOW,0,5,10.34
+2026-12-22T21:35:07.608516+00:00,"Eruwa, Oyo, Nigeria",28.1,27.62,38,1.96,0,Clear sky,0,LOW,0,4,10.41
+2026-12-22T21:35:07.608516+00:00,"Igbeti, Oyo, Nigeria",26.49,26.49,20,1.47,9,Clear sky,0,LOW,0,5,10.24
+2026-12-22T21:35:07.608516+00:00,"Iseyin, Oyo, Nigeria",29.33,27.71,20,1.36,3,Clear sky,0,LOW,0,5,10.29
+2026-12-22T21:35:07.608516+00:00,"Bori, Rivers, Nigeria",27,29.65,79,4.08,3,Clear sky,0,LOW,0,4,11.1
+2026-12-22T21:35:07.608516+00:00,"Elele, Rivers, Nigeria",26.38,26.38,77,1.81,13,Few clouds,0,LOW,0,4,10.92
+2026-12-22T21:35:07.608516+00:00,"Igwuruta, Rivers, Nigeria",27.48,30.25,75,2.73,0,Clear sky,0,LOW,0,4,10.95
+2026-12-22T21:35:07.608516+00:00,"Obigbo, Rivers, Nigeria",27.49,30.27,75,2.73,0,Clear sky,0,LOW,0,4,10.95
+2026-12-22T21:35:07.608516+00:00,"Zing, Taraba, Nigeria",25.18,24.35,23,0.58,7,Clear sky,0,LOW,0,5,10.5
+2026-12-22T21:35:07.608516+00:00,"Anyigba, Kogi, Nigeria",26.16,26.16,28,1.05,1,Clear sky,0,LOW,0,5,10.68
+2026-12-22T21:35:07.608516+00:00,"Madalla, Niger, Nigeria",28.55,31.77,70,1.54,5,Haze,0,LOW,0,5,10.13
+2026-12-22T21:35:07.608516+00:00,"Patigi, Kwara, Nigeria",27.53,26.48,22,2.51,4,Clear sky,0,LOW,0,5,10.17
+2026-12-22T21:35:07.608516+00:00,"Ijebu-Jesa, Osun, Nigeria",24.41,23.66,29,0.63,1,Clear sky,0,LOW,0,5,10.39
