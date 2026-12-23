@@ -1,139 +1,139 @@
 {
   "Umuahia, Abia, Nigeria": {
-    "timestamp": 1798024873.5227878,
+    "timestamp": 1798052147.4103894,
     "data": {
-      "max_rain_prob": 36,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Uyo, Akwa Ibom, Nigeria": {
-    "timestamp": 1798024895.5267942,
+    "timestamp": 1798052169.402324,
     "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
+      "max_rain_prob": 40,
+      "risk_level": "MODERATE"
     }
   },
   "Yola, Adamawa, Nigeria": {
-    "timestamp": 1798024882.9474864,
+    "timestamp": 1798052156.2023063,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Awka, Anambra, Nigeria": {
-    "timestamp": 1798024899.9280095,
+    "timestamp": 1798052173.803625,
     "data": {
       "max_rain_prob": 16,
       "risk_level": "LOW"
     }
   },
   "Yenagoa, Bayelsa, Nigeria": {
-    "timestamp": 1798024913.1506338,
+    "timestamp": 1798052187.0116432,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
   "Makurdi, Benue, Nigeria": {
-    "timestamp": 1798024921.925361,
+    "timestamp": 1798052195.811372,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Calabar, Cross River, Nigeria": {
-    "timestamp": 1798024944.6347558,
+    "timestamp": 1798052218.53002,
     "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
+      "max_rain_prob": 48,
+      "risk_level": "MODERATE"
     }
   },
   "Asaba, Delta, Nigeria": {
-    "timestamp": 1798024962.22989,
+    "timestamp": 1798052236.1160367,
+    "data": {
+      "max_rain_prob": 28,
+      "risk_level": "LOW"
+    }
+  },
+  "Benin City, Edo, Nigeria": {
+    "timestamp": 1798052267.6049886,
     "data": {
       "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
-  "Benin City, Edo, Nigeria": {
-    "timestamp": 1798024993.731231,
-    "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
-    }
-  },
   "Ado Ekiti, Ekiti, Nigeria": {
-    "timestamp": 1798025011.330335,
+    "timestamp": 1798052285.2015758,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Enugu, Enugu, Nigeria": {
-    "timestamp": 1798025015.7306998,
+    "timestamp": 1798052289.5987976,
     "data": {
-      "max_rain_prob": 4,
+      "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
   "Dutse, Jigawa, Nigeria": {
-    "timestamp": 1798025051.6248446,
+    "timestamp": 1798052325.5161002,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kaduna, Kaduna, Nigeria": {
-    "timestamp": 1798025064.8267744,
+    "timestamp": 1798052338.7152581,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kano, Kano, Nigeria": {
-    "timestamp": 1798025082.4543421,
+    "timestamp": 1798052356.3081412,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Birnin Kebbi, Kebbi, Nigeria": {
-    "timestamp": 1798025100.031245,
+    "timestamp": 1798052373.9110413,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Lokoja, Kogi, Nigeria": {
-    "timestamp": 1798025140.3471165,
+    "timestamp": 1798052414.224,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ilorin, Kwara, Nigeria": {
-    "timestamp": 1798025144.7303154,
+    "timestamp": 1798052418.6069753,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikeja, Lagos, Nigeria": {
-    "timestamp": 1798025171.8247972,
+    "timestamp": 1798052445.709536,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Owerri, Imo, Nigeria": {
-    "timestamp": 1798025042.1349022,
+    "timestamp": 1798052316.0094323,
     "data": {
-      "max_rain_prob": 36,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Abeokuta, Ogun, Nigeria": {
-    "timestamp": 1798025220.2296903,
+    "timestamp": 1798052496.5563943,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -147,65 +147,65 @@
     }
   },
   "Akure, Ondo, Nigeria": {
-    "timestamp": 1798025251.7374732,
+    "timestamp": 1798052526.4894717,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Osogbo, Osun, Nigeria": {
-    "timestamp": 1798025278.1332352,
+    "timestamp": 1798052555.0740647,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Jos, Plateau, Nigeria": {
-    "timestamp": 1798025314.0236773,
+    "timestamp": 1798052588.8030117,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Port Harcourt, Rivers, Nigeria": {
-    "timestamp": 1798025318.4274268,
+    "timestamp": 1798052593.1985066,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
   "Ibadan, Oyo, Nigeria": {
-    "timestamp": 1798025282.5363085,
+    "timestamp": 1798052559.573155,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Jalingo, Taraba, Nigeria": {
-    "timestamp": 1798025327.229271,
+    "timestamp": 1798052601.9996507,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikole, Ekiti, Nigeria": {
-    "timestamp": 1798025429.8226514,
+    "timestamp": 1798052703.7129848,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Lafia, Nasarawa, Nigeria": {
-    "timestamp": 1798025193.8234677,
+    "timestamp": 1798052468.594641,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Bori, Rivers, Nigeria": {
-    "timestamp": 1798025576.4333131,
+    "timestamp": 1798052853.398938,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 32,
       "risk_level": "LOW"
     }
   },
@@ -231,14 +231,14 @@
     }
   },
   "Warri, Delta, Nigeria": {
-    "timestamp": 1798024975.4368277,
+    "timestamp": 1798052249.3134718,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
   "Ughelli, Delta, Nigeria": {
-    "timestamp": 1798024971.0237803,
+    "timestamp": 1798052244.9154296,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -252,30 +252,30 @@
     }
   },
   "Auchi, Edo, Nigeria": {
-    "timestamp": 1798025425.4475222,
+    "timestamp": 1798052699.3130302,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikot Ekpene, Akwa Ibom, Nigeria": {
-    "timestamp": 1798024891.1987085,
+    "timestamp": 1798052165.008774,
+    "data": {
+      "max_rain_prob": 16,
+      "risk_level": "LOW"
+    }
+  },
+  "Ogoja, Cross River, Nigeria": {
+    "timestamp": 1798052655.4946811,
     "data": {
       "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
-  "Ogoja, Cross River, Nigeria": {
-    "timestamp": 1798025380.7246225,
-    "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
-    }
-  },
   "Obudu, Cross River, Nigeria": {
-    "timestamp": 1798024953.4345946,
+    "timestamp": 1798052227.3114817,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 4,
       "risk_level": "LOW"
     }
   },
@@ -287,30 +287,30 @@
     }
   },
   "Abakaliki, Ebonyi, Nigeria": {
-    "timestamp": 1798024979.8307364,
+    "timestamp": 1798052253.7158167,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Aba, Abia, Nigeria": {
-    "timestamp": 1798024869.1859574,
+    "timestamp": 1798052143.021505,
     "data": {
-      "max_rain_prob": 12,
+      "max_rain_prob": 16,
       "risk_level": "LOW"
     }
   },
   "Nsukka, Enugu, Nigeria": {
-    "timestamp": 1798025020.1267998,
+    "timestamp": 1798052294.013342,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Afikpo, Ebonyi, Nigeria": {
-    "timestamp": 1798024989.3243744,
+    "timestamp": 1798052263.2002008,
     "data": {
-      "max_rain_prob": 4,
+      "max_rain_prob": 28,
       "risk_level": "LOW"
     }
   },
@@ -322,28 +322,28 @@
     }
   },
   "Nnewi, Anambra, Nigeria": {
-    "timestamp": 1798025354.3248355,
+    "timestamp": 1798052628.2125216,
     "data": {
       "max_rain_prob": 16,
       "risk_level": "LOW"
     }
   },
   "Ogbomosho, Oyo, Nigeria": {
-    "timestamp": 1798025296.418345,
+    "timestamp": 1798052570.3223946,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Iseyin, Oyo, Nigeria": {
-    "timestamp": 1798025572.0256352,
+    "timestamp": 1798052849.025283,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ile-Ife, Osun, Nigeria": {
-    "timestamp": 1798025273.737109,
+    "timestamp": 1798052550.6886976,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -357,7 +357,7 @@
     }
   },
   "Badagry, Lagos, Nigeria": {
-    "timestamp": 1798025162.3314757,
+    "timestamp": 1798052436.2265904,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -371,14 +371,14 @@
     }
   },
   "Ondo, Ondo, Nigeria": {
-    "timestamp": 1798025256.1217654,
+    "timestamp": 1798052530.9310803,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Owo, Ondo, Nigeria": {
-    "timestamp": 1798025550.022238,
+    "timestamp": 1798052823.9182572,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -399,28 +399,28 @@
     }
   },
   "Sokoto, Sokoto, Nigeria": {
-    "timestamp": 1798025322.82759,
+    "timestamp": 1798052597.6008692,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Katsina, Katsina, Nigeria": {
-    "timestamp": 1798025091.2233658,
+    "timestamp": 1798052365.1169877,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Minna, Niger, Nigeria": {
-    "timestamp": 1798025207.0283177,
+    "timestamp": 1798052481.7980733,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Bauchi, Bauchi, Nigeria": {
-    "timestamp": 1798024904.333668,
+    "timestamp": 1798052178.215038,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -434,7 +434,7 @@
     }
   },
   "Gombe, Gombe, Nigeria": {
-    "timestamp": 1798025033.3386555,
+    "timestamp": 1798052307.220875,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -455,7 +455,7 @@
     }
   },
   "Mubi, Adamawa, Nigeria": {
-    "timestamp": 1798024877.9638007,
+    "timestamp": 1798052151.837423,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -469,28 +469,28 @@
     }
   },
   "Gboko, Benue, Nigeria": {
-    "timestamp": 1798024917.5243134,
+    "timestamp": 1798052191.4180436,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Otukpo, Benue, Nigeria": {
-    "timestamp": 1798024935.8209388,
+    "timestamp": 1798052209.6968927,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 4,
       "risk_level": "LOW"
     }
   },
   "Katsina-Ala, Benue, Nigeria": {
-    "timestamp": 1798025363.1461308,
+    "timestamp": 1798052637.011424,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Bida, Niger, Nigeria": {
-    "timestamp": 1798025198.2282467,
+    "timestamp": 1798052472.9996865,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -504,7 +504,7 @@
     }
   },
   "Kontagora, Niger, Nigeria": {
-    "timestamp": 1798025202.6354735,
+    "timestamp": 1798052477.3938153,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -567,9 +567,9 @@
     }
   },
   "Ohafia, Abia, Nigeria": {
-    "timestamp": 1798025336.0400088,
+    "timestamp": 1798052612.9990304,
     "data": {
-      "max_rain_prob": 4,
+      "max_rain_prob": 28,
       "risk_level": "LOW"
     }
   },
@@ -581,28 +581,28 @@
     }
   },
   "Zaria, Kaduna, Nigeria": {
-    "timestamp": 1798025078.0248997,
+    "timestamp": 1798052351.907688,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kafanchan, Kaduna, Nigeria": {
-    "timestamp": 1798025069.2254827,
+    "timestamp": 1798052343.110342,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Funtua, Katsina, Nigeria": {
-    "timestamp": 1798025086.8255844,
+    "timestamp": 1798052360.7126198,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Daura, Katsina, Nigeria": {
-    "timestamp": 1798025474.5196726,
+    "timestamp": 1798052748.4069328,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -616,14 +616,14 @@
     }
   },
   "Argungu, Kebbi, Nigeria": {
-    "timestamp": 1798025095.6227674,
+    "timestamp": 1798052369.5292466,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Yauri, Kebbi, Nigeria": {
-    "timestamp": 1798025113.9212055,
+    "timestamp": 1798052387.8102603,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -637,7 +637,7 @@
     }
   },
   "Jebba, Kwara, Nigeria": {
-    "timestamp": 1798025149.1292393,
+    "timestamp": 1798052423.0124397,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -651,9 +651,9 @@
     }
   },
   "Ikorodu, Lagos, Nigeria": {
-    "timestamp": 1798025176.256636,
+    "timestamp": 1798052450.1042633,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 20,
       "risk_level": "LOW"
     }
   },
@@ -679,21 +679,21 @@
     }
   },
   "Oyo, Oyo, Nigeria": {
-    "timestamp": 1798025305.2224765,
+    "timestamp": 1798052579.1123698,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Saki, Oyo, Nigeria": {
-    "timestamp": 1798025309.6280408,
+    "timestamp": 1798052583.5106552,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Eruwa, Oyo, Nigeria": {
-    "timestamp": 1798025563.2319846,
+    "timestamp": 1798052838.009718,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -728,7 +728,7 @@
     }
   },
   "Ilaro, Ogun, Nigeria": {
-    "timestamp": 1798025536.8234801,
+    "timestamp": 1798052810.7394931,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -749,14 +749,14 @@
     }
   },
   "Okitipupa, Ondo, Nigeria": {
-    "timestamp": 1798025545.6220605,
+    "timestamp": 1798052819.5288274,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Hadejia, Jigawa, Nigeria": {
-    "timestamp": 1798025056.0282698,
+    "timestamp": 1798052329.901948,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -770,7 +770,7 @@
     }
   },
   "Kazaure, Jigawa, Nigeria": {
-    "timestamp": 1798025060.4321935,
+    "timestamp": 1798052334.309949,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -826,16 +826,16 @@
     }
   },
   "Agbor, Delta, Nigeria": {
-    "timestamp": 1798025385.1295404,
+    "timestamp": 1798052659.9097,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 36,
       "risk_level": "LOW"
     }
   },
   "Abraka, Delta, Nigeria": {
-    "timestamp": 1798024957.8282692,
+    "timestamp": 1798052231.7122717,
     "data": {
-      "max_rain_prob": 20,
+      "max_rain_prob": 36,
       "risk_level": "LOW"
     }
   },
@@ -875,9 +875,9 @@
     }
   },
   "Onueke, Ebonyi, Nigeria": {
-    "timestamp": 1798025412.226814,
+    "timestamp": 1798052686.114282,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
@@ -896,9 +896,9 @@
     }
   },
   "Ikom, Cross River, Nigeria": {
-    "timestamp": 1798024949.0205348,
+    "timestamp": 1798052222.8980627,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
@@ -959,28 +959,28 @@
     }
   },
   "Okene, Kogi, Nigeria": {
-    "timestamp": 1798025492.135456,
+    "timestamp": 1798052766.9312067,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ankpa, Kogi, Nigeria": {
-    "timestamp": 1798025122.7249463,
+    "timestamp": 1798052396.623231,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Idah, Kogi, Nigeria": {
-    "timestamp": 1798025131.5418673,
+    "timestamp": 1798052405.4258373,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Keffi, Nasarawa, Nigeria": {
-    "timestamp": 1798025509.7366323,
+    "timestamp": 1798052784.537014,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -1001,10 +1001,10 @@
     }
   },
   "Eket, Akwa Ibom, Nigeria": {
-    "timestamp": 1798024886.9092963,
+    "timestamp": 1798052160.6007159,
     "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
+      "max_rain_prob": 56,
+      "risk_level": "MODERATE"
     }
   },
   "Abak, Akwa Ibom, Nigeria": {
@@ -1015,7 +1015,7 @@
     }
   },
   "Ota, Ogun, Nigeria": {
-    "timestamp": 1798025238.522702,
+    "timestamp": 1798052512.4067914,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
@@ -1029,518 +1029,518 @@
     }
   },
   "Tafawa Balewa, Bauchi, Nigeria": {
-    "timestamp": 1798024908.7407234,
+    "timestamp": 1798052182.6074827,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Oju, Benue, Nigeria": {
-    "timestamp": 1798024931.4186122,
+    "timestamp": 1798052205.3142457,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 4,
       "risk_level": "LOW"
     }
   },
   "Zaki-Biam, Benue, Nigeria": {
-    "timestamp": 1798024940.2329383,
+    "timestamp": 1798052214.1097767,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Oghara, Delta, Nigeria": {
-    "timestamp": 1798024966.6577938,
+    "timestamp": 1798052240.5034842,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
   "Igarra, Edo, Nigeria": {
-    "timestamp": 1798024998.132447,
+    "timestamp": 1798052272.0139184,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Igueben, Edo, Nigeria": {
-    "timestamp": 1798025002.558107,
+    "timestamp": 1798052276.4143097,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 36,
       "risk_level": "LOW"
     }
   },
   "Okada, Edo, Nigeria": {
-    "timestamp": 1798025006.930858,
+    "timestamp": 1798052280.8134253,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
   "Abaji, FCT, Nigeria": {
-    "timestamp": 1798025024.5441096,
+    "timestamp": 1798052298.416159,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Abuja, FCT, Nigeria": {
-    "timestamp": 1798025028.9247088,
+    "timestamp": 1798052302.7998915,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kaltungo, Gombe, Nigeria": {
-    "timestamp": 1798025037.7305095,
+    "timestamp": 1798052311.6267984,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Saminaka, Kaduna, Nigeria": {
-    "timestamp": 1798025073.6391613,
+    "timestamp": 1798052347.506904,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kamba, Kebbi, Nigeria": {
-    "timestamp": 1798025109.5207832,
+    "timestamp": 1798052383.40556,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Zuru, Kebbi, Nigeria": {
-    "timestamp": 1798025118.32424,
+    "timestamp": 1798052392.2135296,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Egbe, Kogi, Nigeria": {
-    "timestamp": 1798025127.122839,
+    "timestamp": 1798052401.0213041,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kabba, Kogi, Nigeria": {
-    "timestamp": 1798025135.9415517,
+    "timestamp": 1798052409.8067884,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Lafiagi, Kwara, Nigeria": {
-    "timestamp": 1798025153.5581477,
+    "timestamp": 1798052427.4111462,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ajegunle, Lagos, Nigeria": {
-    "timestamp": 1798025157.9345307,
+    "timestamp": 1798052431.847328,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikotun, Lagos, Nigeria": {
-    "timestamp": 1798025180.6342468,
+    "timestamp": 1798052454.50783,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Akwanga, Nasarawa, Nigeria": {
-    "timestamp": 1798025185.0237808,
+    "timestamp": 1798052458.9072964,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Karu, Nasarawa, Nigeria": {
-    "timestamp": 1798025189.4463472,
+    "timestamp": 1798052465.216195,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "New Bussa, Niger, Nigeria": {
-    "timestamp": 1798025211.4312496,
+    "timestamp": 1798052487.970095,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Zungeru, Niger, Nigeria": {
-    "timestamp": 1798025215.8339686,
+    "timestamp": 1798052492.1379225,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ifo, Ogun, Nigeria": {
-    "timestamp": 1798025229.7227664,
+    "timestamp": 1798052503.6121802,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ijebu Ode, Ogun, Nigeria": {
-    "timestamp": 1798025234.1191568,
+    "timestamp": 1798052508.0261865,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Sagamu, Ogun, Nigeria": {
-    "timestamp": 1798025242.9208536,
+    "timestamp": 1798052516.8200352,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 20,
       "risk_level": "LOW"
     }
   },
   "Akungba Akoko, Ondo, Nigeria": {
-    "timestamp": 1798025247.325027,
+    "timestamp": 1798052521.2053864,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ore, Ondo, Nigeria": {
-    "timestamp": 1798025260.5285726,
+    "timestamp": 1798052535.3100836,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikire, Osun, Nigeria": {
-    "timestamp": 1798025264.9226882,
+    "timestamp": 1798052539.736341,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ila Orangun, Osun, Nigeria": {
-    "timestamp": 1798025269.3322332,
+    "timestamp": 1798052545.5085301,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Igboho, Oyo, Nigeria": {
-    "timestamp": 1798025292.0191646,
+    "timestamp": 1798052565.8992307,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Okeho, Oyo, Nigeria": {
-    "timestamp": 1798025300.8330812,
+    "timestamp": 1798052574.7098966,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Mutum Biyu, Taraba, Nigeria": {
-    "timestamp": 1798025331.6273556,
+    "timestamp": 1798052608.5864382,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ikot Abasi, Akwa Ibom, Nigeria": {
-    "timestamp": 1798025340.4282506,
+    "timestamp": 1798052617.3949556,
     "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
+      "max_rain_prob": 44,
+      "risk_level": "MODERATE"
     }
   },
   "Aguleri, Anambra, Nigeria": {
-    "timestamp": 1798025349.9248357,
+    "timestamp": 1798052623.806195,
+    "data": {
+      "max_rain_prob": 8,
+      "risk_level": "LOW"
+    }
+  },
+  "Uga, Anambra, Nigeria": {
+    "timestamp": 1798052632.605542,
+    "data": {
+      "max_rain_prob": 24,
+      "risk_level": "LOW"
+    }
+  },
+  "Ugbokolo, Benue, Nigeria": {
+    "timestamp": 1798052641.428852,
     "data": {
       "max_rain_prob": 4,
       "risk_level": "LOW"
     }
   },
-  "Uga, Anambra, Nigeria": {
-    "timestamp": 1798025358.7227962,
-    "data": {
-      "max_rain_prob": 36,
-      "risk_level": "LOW"
-    }
-  },
-  "Ugbokolo, Benue, Nigeria": {
-    "timestamp": 1798025367.5253847,
-    "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
-    }
-  },
   "Akamkpa, Cross River, Nigeria": {
-    "timestamp": 1798025371.9260592,
+    "timestamp": 1798052646.7282672,
     "data": {
-      "max_rain_prob": 0,
-      "risk_level": "LOW"
+      "max_rain_prob": 40,
+      "risk_level": "MODERATE"
     }
   },
   "Obubra, Cross River, Nigeria": {
-    "timestamp": 1798025376.326839,
+    "timestamp": 1798052651.1044428,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 8,
       "risk_level": "LOW"
     }
   },
   "Ibusa, Delta, Nigeria": {
-    "timestamp": 1798025389.5252697,
+    "timestamp": 1798052664.3046374,
+    "data": {
+      "max_rain_prob": 28,
+      "risk_level": "LOW"
+    }
+  },
+  "Kwale, Delta, Nigeria": {
+    "timestamp": 1798052670.884851,
     "data": {
       "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
-  "Kwale, Delta, Nigeria": {
-    "timestamp": 1798025393.9418995,
-    "data": {
-      "max_rain_prob": 4,
-      "risk_level": "LOW"
-    }
-  },
   "Oleh, Delta, Nigeria": {
-    "timestamp": 1798025398.3249717,
+    "timestamp": 1798052675.3036509,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Patani, Delta, Nigeria": {
-    "timestamp": 1798025402.735924,
+    "timestamp": 1798052679.6848903,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Afuze, Edo, Nigeria": {
-    "timestamp": 1798025416.627674,
+    "timestamp": 1798052690.5164144,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Agenebode, Edo, Nigeria": {
-    "timestamp": 1798025421.0303779,
+    "timestamp": 1798052694.8990753,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ise-Ekiti, Ekiti, Nigeria": {
-    "timestamp": 1798025434.2451637,
+    "timestamp": 1798052708.9947793,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Otun-Ekiti, Ekiti, Nigeria": {
-    "timestamp": 1798025438.6254687,
+    "timestamp": 1798052713.398012,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Oji River, Enugu, Nigeria": {
-    "timestamp": 1798025443.0252151,
+    "timestamp": 1798052717.8409157,
     "data": {
       "max_rain_prob": 16,
       "risk_level": "LOW"
     }
   },
   "Bwari, FCT, Nigeria": {
-    "timestamp": 1798025447.4385006,
+    "timestamp": 1798052722.1989598,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Gwagwalada, FCT, Nigeria": {
-    "timestamp": 1798025451.826777,
+    "timestamp": 1798052728.7834015,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Mbaise, Imo, Nigeria": {
-    "timestamp": 1798025456.2409136,
+    "timestamp": 1798052733.191067,
     "data": {
-      "max_rain_prob": 16,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Mbano, Imo, Nigeria": {
-    "timestamp": 1798025460.628164,
+    "timestamp": 1798052737.5992289,
     "data": {
-      "max_rain_prob": 36,
+      "max_rain_prob": 24,
       "risk_level": "LOW"
     }
   },
   "Bichi, Kano, Nigeria": {
-    "timestamp": 1798025470.1466517,
+    "timestamp": 1798052744.0022957,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Jega, Kebbi, Nigeria": {
-    "timestamp": 1798025478.9181266,
+    "timestamp": 1798052752.8069446,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Isanlu, Kogi, Nigeria": {
-    "timestamp": 1798025483.348982,
+    "timestamp": 1798052757.2210956,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Obajana, Kogi, Nigeria": {
-    "timestamp": 1798025487.7214386,
+    "timestamp": 1798052761.6139314,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ajasse Ipo, Kwara, Nigeria": {
-    "timestamp": 1798025496.5277345,
+    "timestamp": 1798052771.3013186,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ajangbadi, Lagos, Nigeria": {
-    "timestamp": 1798025500.9523473,
+    "timestamp": 1798052775.712336,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ibeju-Lekki, Lagos, Nigeria": {
-    "timestamp": 1798025505.325343,
+    "timestamp": 1798052780.1291475,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Kuta, Niger, Nigeria": {
-    "timestamp": 1798025514.1260307,
+    "timestamp": 1798052791.071357,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Mokwa, Niger, Nigeria": {
-    "timestamp": 1798025518.5355558,
+    "timestamp": 1798052795.5010934,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Atan, Ogun, Nigeria": {
-    "timestamp": 1798025522.9292364,
+    "timestamp": 1798052799.8834624,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ayetoro, Ogun, Nigeria": {
-    "timestamp": 1798025532.450166,
+    "timestamp": 1798052806.3102953,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 20,
       "risk_level": "LOW"
     }
   },
   "Igbara-Oke, Ondo, Nigeria": {
-    "timestamp": 1798025541.232325,
+    "timestamp": 1798052815.1287785,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ejigbo, Osun, Nigeria": {
-    "timestamp": 1798025554.4269803,
+    "timestamp": 1798052829.200011,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ile-Ogbo, Osun, Nigeria": {
-    "timestamp": 1798025558.8218591,
+    "timestamp": 1798052833.6023161,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Igbeti, Oyo, Nigeria": {
-    "timestamp": 1798025567.6247656,
+    "timestamp": 1798052842.4499466,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Elele, Rivers, Nigeria": {
-    "timestamp": 1798025580.8270383,
+    "timestamp": 1798052857.7908757,
     "data": {
-      "max_rain_prob": 20,
+      "max_rain_prob": 16,
       "risk_level": "LOW"
     }
   },
   "Igwuruta, Rivers, Nigeria": {
-    "timestamp": 1798025590.323943,
+    "timestamp": 1798052864.2217236,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
   "Obigbo, Rivers, Nigeria": {
-    "timestamp": 1798025594.723067,
+    "timestamp": 1798052868.6155407,
     "data": {
-      "max_rain_prob": 0,
+      "max_rain_prob": 12,
       "risk_level": "LOW"
     }
   },
   "Zing, Taraba, Nigeria": {
-    "timestamp": 1798025599.1389315,
+    "timestamp": 1798052873.0150464,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Anyigba, Kogi, Nigeria": {
-    "timestamp": 1798025603.521934,
+    "timestamp": 1798052877.4155688,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Madalla, Niger, Nigeria": {
-    "timestamp": 1798025607.9302642,
+    "timestamp": 1798052881.8090718,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Patigi, Kwara, Nigeria": {
-    "timestamp": 1798025612.3231547,
+    "timestamp": 1798052887.0972288,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
     }
   },
   "Ijebu-Jesa, Osun, Nigeria": {
-    "timestamp": 1798025616.7302258,
+    "timestamp": 1798052891.512802,
     "data": {
       "max_rain_prob": 0,
       "risk_level": "LOW"
